@@ -1,0 +1,35 @@
+.story-list {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  background: var(--color-background-primary);
+  overflow-y: auto;
+}
+
+.story-list-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.stories-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 0 12px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.stories-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-height: 600px) {
+  .story-list-title {
+    font-size: 14px;
+  }
+}

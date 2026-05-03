@@ -1,0 +1,42 @@
+export const STORIES_DATA = [
+  {
+    id: 1,
+    user: 'sarah_travels',
+    avatar: '🏖️',
+    timestamp: '2m ago',
+    image: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+    duration: 5000,
+  },
+  {
+    id: 2,
+    user: 'john_photography',
+    avatar: '📸',
+    timestamp: '15m ago',
+    image: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+    duration: 5000,
+  },
+  {
+    id: 3,
+    user: 'emma_food',
+    avatar: '🍕',
+    timestamp: '32m ago',
+    image: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+    duration: 5000,
+  },
+  {
+    id: 4,
+    user: 'alex_fitness',
+    avatar: '💪',
+    timestamp: '1h ago',
+    image: 'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+    duration: 5000,
+  },
+  {
+    id: 5,
+    user: 'lisa_art',
+    avatar: '🎨',
+    timestamp: '2h ago',
+    image: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
+    duration: 5000,
+  },
+];

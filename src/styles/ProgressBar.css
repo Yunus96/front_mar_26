@@ -1,0 +1,25 @@
+.progress-bars {
+  display: flex;
+  gap: 4px;
+  padding: 8px 8px 0;
+  z-index: 10;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar.completed {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.progress-fill {
+  height: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 2px;
+  transition: width 0.1s linear;
+}

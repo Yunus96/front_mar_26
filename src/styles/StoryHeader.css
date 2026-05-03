@@ -1,0 +1,51 @@
+.story-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, transparent 100%);
+  z-index: 10;
+}
+
+.story-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.story-avatar {
+  font-size: 32px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.story-username {
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+}
+
+.story-timestamp {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.story-menu {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+}
